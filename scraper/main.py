@@ -30,8 +30,8 @@ if __name__ == "__main__":
     t1 = threading.Thread(target=run_script, args=("scraper_car", SCRAPER_CAR_INTERVAL), daemon=True)
     t2 = threading.Thread(target=run_script, args=("scraper_queue", SCRAPER_QUEUE_INTERVAL), daemon=True)
 
-    t1.start()
+    # t1.start()
     t2.start()
 
-    t1.join()
+    # t1.join()
     t2.join()
